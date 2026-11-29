@@ -1,0 +1,18 @@
+# 테스트를 돌릴 때만 쓰는 설정이에요. src/main/resources의 설정 대신 이 값이 쓰입니다.
+spring:
+  datasource:
+    # MODE=MySQL: H2에게 MySQL처럼 동작해 달라고 부탁하는 옵션
+    url: jdbc:h2:mem:umc_movie;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      # 테스트마다 메모리 DB의 스키마를 새로 만들어 엔티티 매핑도 함께 검증합니다.
+      ddl-auto: create-drop
+    open-in-view: false
+
+# 이 값이 없으면 JwtUtil이 만들어지지 못해 테스트가 시작도 못 합니다
+jwt:
+  secret: test-secret-for-context-loading-only
+  access-expiration: 3600
