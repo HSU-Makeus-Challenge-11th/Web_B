@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/UMC/Web_B/Jackie/FE/week9/src/app/(member)/mypage/page.tsx"],"sourcesContent":["import { MyPage } from \"@/features/member/my-page\";\r\n\r\nexport default function Page() {\r\n  return <MyPage />;\r\n}\r\n"],"names":["Page","MyPage"],"mappings":";;;;;;;;;;;;AAEe,SAASA;IACtB,qBAAO,6VAACC;;;;;AACV"}}]
+}

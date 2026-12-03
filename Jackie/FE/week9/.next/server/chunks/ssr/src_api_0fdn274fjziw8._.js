@@ -1,0 +1,3 @@
+module.exports=[74719,a=>{"use strict";var b=a.i(89399);a.s(["f",0,function(){return b.f.get("favorites").json()}])},20970,a=>{"use strict";var b=a.i(28457);a.s(["f",0,function(a){return b.f.get(`movie/${a}`,{searchParams:{language:"ko-KR"}}).json()}])},28457,a=>{"use strict";var b=a.i(22483),c=a.i(40678);let d=b.f.create({baseUrl:`${c.f.tmdbApiBaseUrl}/`,headers:{Authorization:`Bearer ${c.f.tmdbAccessToken}`}});a.s(["f",0,d])}];
+
+//# sourceMappingURL=src_api_0fdn274fjziw8._.js.map

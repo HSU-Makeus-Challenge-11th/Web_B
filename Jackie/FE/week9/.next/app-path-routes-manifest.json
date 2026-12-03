@@ -1,0 +1,11 @@
+{
+  "/(auth)/login/page": "/login",
+  "/(auth)/signup/page": "/signup",
+  "/(member)/mypage-update/page": "/mypage-update",
+  "/(member)/mypage/page": "/mypage",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/movies/[movieId]/page": "/movies/[movieId]",
+  "/page": "/",
+  "/search/page": "/search"
+}
